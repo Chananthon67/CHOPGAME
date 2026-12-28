@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LENGAME | Reviews</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reviews.css">
+</head>
+<body>
+
+<header class="header">
+    <a class="logo" href="index.html">LEN<span>GAME</span></a>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="products.html">PRODUCTS</a>
+        <a href="cart.html">CART <b id="cartCount">0</b></a>
+        <a class="active" href="reviews.html">REVIEWS</a>
+    </nav>
+</header>
+
+<main class="page-wrap reviews-container">
+
+    <p class="eyebrow">PLAYER FEEDBACK</p>
+
+    <h1>รีวิวจากลูกค้า <span>(REVIEWS)</span></h1>
+
+    <form id="reviewForm" class="review-form">
+
+        <label>
+            ชื่อของคุณ
+            <input id="reviewName" required maxlength="40"
+                   placeholder="กรอกชื่อของคุณ">
+        </label>
+
+        <label>
+            คะแนนความพึงพอใจ
+            <select id="reviewRating">
+                <option value="5">★★★★★ (5 คะแนน)</option>
+                <option value="4">★★★★☆ (4 คะแนน)</option>
+                <option value="3">★★★☆☆ (3 คะแนน)</option>
+                <option value="2">★★☆☆☆ (2 คะแนน)</option>
+                <option value="1">★☆☆☆☆ (1 คะแนน)</option>
+            </select>
+        </label>
+
+        <label>
+            ความคิดเห็น
+            <textarea id="reviewText" required maxlength="500"
+                      placeholder="แบ่งปันความคิดเห็นของคุณ..."></textarea>
+        </label>
+
+        <button class="button" type="submit">
+            ส่งรีวิว
+        </button>
+
+    </form>
+
+    <h2 class="subheading">ความคิดเห็นจากผู้เล่น</h2>
+
+    <div id="reviewList" class="review-list"></div>
+
+</main>
+
+<footer>
+    <h2>LEN<span>GAME</span></h2>
+    <p>YOUR GAME. YOUR WORLD.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
