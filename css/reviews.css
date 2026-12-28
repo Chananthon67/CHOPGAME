@@ -1,0 +1,171 @@
+
+/* ===== LENGAME REVIEWS ===== */
+
+.reviews-container {
+    max-width: 1000px;
+    margin: 55px auto;
+    padding: 35px;
+    background: linear-gradient(145deg, #111a14, #080d09);
+    border: 1px solid #203c29;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 255, 100, 0.06);
+}
+
+/* Heading */
+
+.reviews-container h1 {
+    color: #39f27b;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.reviews-container .eyebrow {
+    color: #39f27b;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Review Form */
+
+.review-form {
+    display: grid;
+    gap: 22px;
+    padding: 30px;
+    background: #141d17;
+    border: 1px solid #294632;
+    border-radius: 12px;
+}
+
+.review-form label {
+    display: grid;
+    gap: 10px;
+    color: #39f27b;
+    font-weight: bold;
+}
+
+/* Input */
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    background: #080d09;
+    color: white;
+    border: 1px solid #31583b;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    border-color: #39f27b;
+    box-shadow: 0 0 12px rgba(57, 242, 123, 0.15);
+}
+
+.review-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Submit Button */
+
+.review-form .button {
+    background: #39f27b;
+    color: #080b09;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.review-form .button:hover {
+    background: #8affad;
+    box-shadow: 0 0 20px rgba(57, 242, 123, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Review List */
+
+.subheading {
+    margin-top: 45px;
+    color: #39f27b;
+    font-size: 24px;
+}
+
+.review-list {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Review Card */
+
+.review-card {
+    background: #141d17;
+    border: 1px solid #294632;
+    padding: 22px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    border-color: #39f27b;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(57, 242, 123, 0.08);
+}
+
+.review-card strong {
+    color: white;
+    font-size: 18px;
+}
+
+.review-card p {
+    color: #a5b2a9;
+    line-height: 1.8;
+}
+
+/* Stars */
+
+.stars {
+    color: #39f27b;
+    font-size: 22px;
+    letter-spacing: 4px;
+    margin: 8px 0;
+}
+
+/* Empty Review */
+
+.empty {
+    background: #111813;
+    border: 1px dashed #39f27b;
+    padding: 35px;
+    border-radius: 10px;
+    text-align: center;
+    color: #a5b2a9;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .reviews-container {
+        margin: 25px 12px;
+        padding: 20px;
+    }
+
+    .reviews-container h1 {
+        font-size: 27px;
+    }
+
+    .review-form {
+        padding: 18px;
+    }
+}
