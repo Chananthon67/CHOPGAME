@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LENGAME | Christmas Sale 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">LEN<span>GAME</span></a>
+    <nav>
+      <a href="#">HOME</a>
+      <a href="#" class="active">PRODUCTS</a>
+      <a href="#products">GAME</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">SPECIAL SEASON EVENT</p>
+        <h1>CHRISTMAS<br><span>SALE 2026</span></h1>
+        <p>ส่งท้ายปีด้วยเกมสุดฮิต ลดราคาพิเศษในช่วงเทศกาล</p>
+        <a href="#products" class="shop-button">SHOP NOW</a>
+      </div>
+      <div class="hero-decoration"></div>
+    </section>
+
+    <section class="sale-banner">
+      <div>
+        <p class="sale-label">LIMITED TIME OFFER</p>
+        <h2>CHRISTMAS SPECIAL DEALS</h2>
+        <p>โปรโมชั่นพิเศษ ลดสูงสุด 60%</p>
+      </div>
+      <div class="countdown-area">
+        <p>สิ้นสุดโปรโมชั่นใน</p>
+        <div id="countdown" class="countdown">
+          <span>กำลังโหลด...</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CHOOSE YOUR GAME</p>
+          <h2>เกมแนะนำ <span>ประจำเทศกาล</span></h2>
+        </div>
+        <input type="text" id="searchInput" placeholder="ค้นหาเกม...">
+      </div>
+
+      <div id="productList" class="product-grid"></div>
+
+      <section id="productDetail" class="product-detail hidden">
+        <button id="backButton" class="back-button">← กลับไปหน้าสินค้า</button>
+        <div id="detailContent"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <h2>LEN<span>GAME</span></h2>
+    <p>YOUR GAME. YOUR WORLD.</p>
+    <p class="copyright">© 2026 LENGAME. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
