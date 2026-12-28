@@ -1,0 +1,181 @@
+
+/* =========================
+   CHOPGAME - BLACK & GREEN
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080b09;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #101713;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #263b2d;
+}
+
+.logo {
+    color: #39ff14;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #39ff14;
+}
+
+/* HOME HERO */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #101c14, #080b09);
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #39ff14;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #cccccc;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: #39ff14;
+    color: #080b09;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #24cc0b;
+    transform: translateY(-3px);
+}
+
+/* INTRO */
+
+.intro {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.intro h2 {
+    color: #39ff14;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    color: #cccccc;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* ABOUT PAGE */
+
+.about-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #101c14, #080b09);
+}
+
+.about-hero h1 {
+    color: #39ff14;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.about-hero p {
+    color: #cccccc;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+.about-content h2 {
+    color: #39ff14;
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+.about-content p {
+    color: #cccccc;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #101713;
+    border-top: 1px solid #263b2d;
+    text-align: center;
+    padding: 25px;
+    color: #999999;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+}
